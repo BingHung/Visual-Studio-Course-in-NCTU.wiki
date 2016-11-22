@@ -85,11 +85,48 @@ Below is the roadmap of this course
  - Inheritance
  - Polymorphism (Dynamic binding)
 - Class and Object
- - Data member (& How to access ?)
-   - Attributtes (ReadOnly, WriteOnly)   
- - Method member (& How to access ? )
+ - Data member (& How to access ? dot notation)
+   - Property (ReadOnly, WriteOnly)
+     - Get , Set   
+     - Start with _ plus small capital letter
+   - Field 
+     - Start with big capital letter
+     - Default Value
+ - Method member (& How to access ? dot notation )
+   - Sub
+   - Function
    - Method overload
+ - Member modifiers
+   - Private / Public / Protected
+ - Data Protection
+   - Public field
+   - Private field , Public Function (Set, Get)
+   - Private filed , Public Property (Set, Get)
+   - Automatically implement Property
  - Class declaration
      - Constructor
-    - Destructor
+        - Constructor Overload
+        - Object Initialization Formula
+     - Destructor
  - Create Object
+ - Share Member
+ - Overload
+ - Override
+
+
+#[9] Interface
+#[10] Delegate
+
+- Lambda
+#[11] Collection
+
+- ArrayList
+- Queue
+- Stack
+- Hashtable
+- SortedList
+
+#[12] Generic
+
+- List
+- Dictionary
