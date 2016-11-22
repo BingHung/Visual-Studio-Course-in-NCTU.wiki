@@ -118,6 +118,7 @@ Below is the roadmap of this course
 #[10] Delegate
 
 - Lambda
+
 #[11] Collection
 
 - ArrayList
