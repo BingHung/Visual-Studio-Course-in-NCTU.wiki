@@ -1,0 +1,53 @@
+Welcome to the Visual-Studio-Course-in-NCTU wiki! 
+Tks for Rony Sian invited me to teach the course with him . It's a wonderful experience.
+So , I am teaching Visual Studio in mechanical engineering department , NCTU this year (2016-2).
+
+Below is the roadmap of this course
+
+#[1] Visual Basic _ The Basic
+
+- Introduction to Visual Studio 2015 IDE
+- Variable , Constant declaration and initialization
+- Console (Write , Read ...)
+- String Operation (+ , & , formatting output , vbTab , vbNewLine)
+- Type casting (var , cdbl , parse)
+- Identifiers
+
+#[2] VB Operations
+
+- Assign operation (=)
+- Unary operation
+- Arithmetic operation
+- Relation operation ( = > < ...)
+- Logic operation ( And , Or , Xor , Not)
+- Compound operation
+- Order of the operation 
+
+#[3] Project One - Simple Calculator
+#[4] Control Flow (decision and iteration)
+- Selection
+  - Switch
+  - Select Case
+  - Choose
+  - If
+    - If ... Then
+    - If ... Then ... Else ...
+    - If .. Then ... Elseif ...Else...
+    - IIf
+- Repetition
+  - For loop
+    - For ... Next (Count)
+    - For Each ... Next (Array)
+  - While loop
+    - Do While ... Loop
+    - Do ... Loop While
+  - Infinite loop
+- Continue
+- Break
+- Nested Structure
+- Exception Handle
+ - Try ... Catch ... Finally ... End Try
+
+#[5] Array 
+
+
