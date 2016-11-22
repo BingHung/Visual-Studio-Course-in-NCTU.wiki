@@ -1,6 +1,6 @@
-Welcome to the Visual-Studio-Course-in-NCTU wiki! 
-Tks for Rony Sian invited me to teach the course with him . It's a wonderful experience.
-So , I am teaching Visual Studio in mechanical engineering department , NCTU this year (2016-2).
+- Welcome to the Visual-Studio-Course-in-NCTU wiki! 
+- Tks for Rony Sian invited me to teach the course with him . It's a wonderful experience.
+- I am teaching Visual Studio in mechanical engineering department , NCTU this year (2016-2).
 
 Below is the roadmap of this course
 
