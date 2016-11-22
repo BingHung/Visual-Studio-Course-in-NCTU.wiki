@@ -25,6 +25,7 @@ Below is the roadmap of this course
 
 #[3] Project One - Simple Calculator
 #[4] Control Flow (decision and iteration)
+
 - Selection
   - Switch
   - Select Case
@@ -42,12 +43,52 @@ Below is the roadmap of this course
     - Do While ... Loop
     - Do ... Loop While
   - Infinite loop
-- Continue
-- Break
+- Continue / Break
 - Nested Structure
 - Exception Handle
  - Try ... Catch ... Finally ... End Try
 
 #[5] Array 
 
+- Array declaration , initialization , Length property , Index Access
+- One dimension array object (common method)
+  - Array.Sort
+  - Array.Reverse
+  - Array.IndexOf
+  - Array.Resize
+- Multi-dimension array
+ - Get Length
+ - GetLowerBound , GetUpperBound
+- Dynamic Array
 
+#[6] Sub-Program
+ 
+- Built-In Function 
+ - math ...
+- Self-Defined Function
+ - Function
+ - Sub
+ - Call by value
+ - Call by Reference
+ - array passing 
+ - method overload
+ - recursion
+- Variable Life Span
+ - local variable
+ - global variable
+
+#[7] Object-Oriented Programing
+
+- OOP features
+ - Encapsulation (Software IC)
+ - Inheritance
+ - Polymorphism (Dynamic binding)
+- Class and Object
+ - Data member (& How to access ?)
+   - Attributtes (ReadOnly, WriteOnly)   
+ - Method member (& How to access ? )
+   - Method overload
+ - Class declaration
+     - Constructor
+    - Destructor
+ - Create Object
