@@ -99,10 +99,10 @@ Below is the roadmap of this course
  - Member modifiers
    - Private / Public / Protected
  - Data Protection
-   - Public field
-   - Private field , Public Function (Set, Get)
-   - Private filed , Public Property (Set, Get)
-   - Automatically implement Property
+     - Public field
+     - Private field , Public Function (Set, Get)
+     - Private filed , Public Property (Set, Get)
+     - Automatically implement Property
  - Class declaration
      - Constructor
         - Constructor Overload
