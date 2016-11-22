@@ -78,7 +78,7 @@ Below is the roadmap of this course
  - global variable
 
 #[7] Project Two - Final Code
-#[8] Object-Oriented Programing
+#[8] Object-Oriented Programming
 
 - OOP features
  - Encapsulation (Software IC)
