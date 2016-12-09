@@ -25,6 +25,8 @@ aka Heat Equation.
 
 推導過程 : Similar procedure
 
+## Sumup
+
 * 若穩態，則代表，不隨時間而改變，對時間的微分為零
 * 若少哪一個維度，則去除哪一個維度的項
 * 若沒有熱源產生則 g_dot = 0
@@ -39,8 +41,39 @@ aka Heat Equation.
 
 ## vapor's thermal conductivity
 
+* 氣體是藉由分子碰撞來傳地能量
+* 溫度高代表分子動能高 => 代表較大的碰撞次數 => 較佳熱傳導性
+* 溫度越高，氣體的熱傳導係數越大
+* 分子量越大，熱傳導係數越小
+* 壓力增大(溫度不變)，單位體積內的分子數增加，但分子動能沒變，傳導性不變　
+
 ## liquid's thermal conductivity
+
+* 液體是藉由分子碰撞來傳地能量，不過液體間的間距較小 => 故分子之間的作用力，也會影響
+* 大部分的液體，其熱傳導係數，會隨著溫度增加而降低 (但是水跟甘油有一定的區間，不受用)
+* 壓力沒影響
 
 ## solid's thermal conductivity
 
+* 分子之間具有固定鍵結 => 是用 晶格的震動(非金屬 Major) + 自由電子(金屬 Major)傳遞 ，兩種方式來傳地能量
+* 好的電導體，也是好的熱導體
+* 壓力沒影響 
+
+## SumUp => 固體 > 液體 >氣體
+
+* 固體 (10^2)
+* 液體 (10^-1)
+* 氣體 (10^-2)
+
 # Boundary Conditions
+
+* 物體內的溫度 ，隨著 時間 與 空間 而改變的 T(x,y,z,t)
+* 一般來說，溫度變化不大，材料是 homogeneous 時可以把 k = const (如此 non-linear -> linear)
+* thermal diffusivity (傳導能力 / 儲熱能力(材料熱容量)) 
+* possion equation
+* Laplace equation
+
+* [BC1] Const Temperature
+* [BC2] Const Heat Flux
+* [BC3] No Heat Flux (adiabatic)
+* [BC4] Convection
