@@ -67,11 +67,15 @@ aka Heat Equation.
 
 # Boundary Conditions
 
+## Dimensions
+
 * 物體內的溫度 ，隨著 時間 與 空間 而改變的 T(x,y,z,t)
 * 一般來說，溫度變化不大，材料是 homogeneous 時可以把 k = const (如此 non-linear -> linear)
 * thermal diffusivity (傳導能力 / 儲熱能力(材料熱容量)) 
 * possion equation
 * Laplace equation
+
+##  4 BCs
 
 * [BC1] Const Temperature
 * [BC2] Const Heat Flux
