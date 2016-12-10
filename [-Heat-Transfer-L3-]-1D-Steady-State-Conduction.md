@@ -27,5 +27,14 @@
 
 # [5] Heat Resistance
 
+* 一般假設 一維，穩態， k = const , 無熱源 ，邊界定溫
+
+* [Case1] 平面牆問題 => Rth = dx/kA
+* [Case2] 等效熱阻 => 串聯，並聯
+* [Case3] 圓柱問題 => Rth = (lnro/ri)/(2*PI*k*L)
+* [Case4] 對流邊界熱阻 => Rth = 1/hA
+* [Case5] 接觸熱阻 => (1. 各個固體的接觸點傳導 2.空隙間氣體傳導)
+* [Case6] 複合熱阻
+
 
 
