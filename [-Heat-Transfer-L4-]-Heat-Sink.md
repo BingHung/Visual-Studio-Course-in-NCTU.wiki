@@ -50,3 +50,10 @@ Q = (hconsmL +kmsinhmL) /(hsinhmL +kmcoshmL) * (T0 -T00)
 * (App2) 薄片 >> 長針狀
 * (App3) 氣體環境 > 液體環境
 * 設計上基本 Efin > 2 才考慮加裝散熱片 (成本考量) 
+
+# Heat Resistance of the heat sink
+
+# Special Issue
+
+* 材料移動的問題 (鑄造，滾軋)
+* 內部有熱源 (內部有電線)
