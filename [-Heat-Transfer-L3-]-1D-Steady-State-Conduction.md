@@ -47,5 +47,8 @@
 * Spherical Tumbler
 * Flat Wall
 
-# Total heat transfer coefficient
+# Total heat transfer coefficient (U)
 
+* Flat Wall
+* Round Tube
+* Use U to deisign HX's capability
