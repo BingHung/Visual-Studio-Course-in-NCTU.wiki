@@ -41,4 +41,11 @@
 * 壓降 ~ 溫度差 ~ 電位差
 * 流阻 ~ 熱阻 ~ 電阻
 
+# Insulation Boundary Thickness
+
+* Round Tube (rcr issue)
+* Spherical Tumbler
+* Flat Wall
+
+# Total heat transfer coefficient
 
