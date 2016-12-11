@@ -59,7 +59,7 @@
 * 若黏滯係數為常數可以進一步簡化 -> |Navier Stokes equation| , include |Laplacian operator|
 * 物理意義 -> 單位體積慣性力(inertia force) = 單位體積壓力(pressure force) + 單位體積物體力(body force) + 單位體積黏滯力(viscous force)
 
-## Energy Equation
+## Energy Equation (能量守恒方程)
 
 * E_I/O(單位流體儲能，流入流出) + Q(傳導) + Eg(內部熱源) + W
 * Ein - Eout + Qin - Wout +Eg = dE/dt
