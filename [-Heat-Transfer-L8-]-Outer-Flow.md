@@ -42,14 +42,46 @@
 # Turbulent Flow Boundary
 
 * Re 逐漸增大，層流 -> 紊流 ，其流速會隨時間產生變動，而且是不規則性的
-* 雷諾應力
+* 雷諾應力 -> 在紊流，上下層流之間有明顯動量交換，衍生額外剪應力
 * eddy thermal conductivity
 * 紊流，對熱傳是有幫助的，不過卻會導致更大的摩擦力 !!!
 
+## 邊界層厚度
+
+* 考慮以下兩種流場 -> (1. x=0 就已經是紊流邊界層開始成長之處 ， 2.當 Rex >5E5 才開始進入紊流)
+* 溫度邊界層(紊流)，之後討論...
+
 # Viscosity and Heat Transfer Relationship
+
+* St(Stanton number) => 流體對流熱傳率 / 流體熱容率
+* Pr = 1 ， 雷諾類比 (Reynolds analogy) 流體摩擦與熱傳遞的關係
+* 討論 Pr 影響 ，柯本類比 (Colburn analogy)
+* Reynolds and Colburn analogy 在層流紊流都適用
 
 # Turbulent Flow Convection Parameter
 
+* 壁面固定熱通量
+* h 與 Cfx 之圖形
+
 # Fluid Metal Flow
 
+* 液體金屬，k值大於一般流體，有較高的熱傳遞率
+* 液體金屬，Pr極小，溫度邊界層厚度 >> 速度邊界層
+
 # Flow Through Sphere or Cylinder
+
+* 流動特性 -> (停滯點，邊界層，邊界層分離，尾流)
+* 上游 : 流動截面積變小 ，流體加速 ，下游 : 相反
+* 上游 : favorable pressure gradient , 下游 : adverse pressure gradient
+* 下游 ； 邊界層厚度逐漸變厚 -> 到某一點，發生了流體脫離物體表面 -> "分離" ，此點黏滯力 = 0
+* 過了分離點，重現回流狀態
+* Re < 2E5 層流 ; Re > 2E5 紊流
+* 紊流動量傳遞較佳，故分離現象會延遲發生
+
+## 阻力係數
+
+* 阻力來源 (1. 流體的黏滯性 -> 摩擦阻力 ， 2. 物體前後端壓力不同所產生的阻力 -> 壓力阻力，形狀阻力)
+* 後端因為有分離現象，產生"渦流" -> 後端形成低壓區 ，使物體前後端有停滯現象，故形成高壓區
+* 隨著邊界層發展 Nu 下降
+* 渦流可以增強熱傳 Nu 上升
+* 層流轉紊流， Nu 會上升
