@@ -50,6 +50,22 @@
 * 各個方向的"重力方向分量" ，與流體元素在各方向的加速度
 * 流體元素所受應力是相對的 ，共有 "三個正向應力" ， "六個方向剪應力" ，可以用矩陣表示
 
-### Navier-Stokes Equations
+### Navier-Stokes Equation
+
+* 生活中大部分的流體屬於 "牛頓流體" -> 剪應力與速度梯度呈線性關係
+* 若加上 "等向性(isotropic)" -> .... |constitutive equations|
+* 對大部分氣體，與絕大部分單原子氣體 -> 第二黏滯係數可以簡化 <Stoke's hypothesis> 
+* 若流體為 "液體" 則絕大部分液體，為不可壓縮
+* 若黏滯係數為常數可以進一步簡化 -> |Navier Stokes equation| , include |Laplacian operator|
+* 物理意義 -> 單位體積慣性力(inertia force) = 單位體積壓力(pressure force) + 單位體積物體力(body force) + 單位體積黏滯力(viscous force)
+
+## Energy Equation
+
+* E_I/O(單位流體儲能，流入流出) + Q(傳導) + Eg(內部熱源) + W
+* Ein - Eout + Qin - Wout +Eg = dE/dt
 
 # Newton Cooling Law
+
+* 對流熱傳係數，f(表面，流體之溫差，流體熱傳導係數，表面處溫度梯度...)
+
+
