@@ -47,5 +47,8 @@
 
 ## Momentum Equation (動量守恒方程)
 
+* 各個方向的"重力方向分量" ，與流體元素在各方向的加速度
+* 流體元素所受應力是相對的 ，共有 "三個正向應力" ， "六個方向剪應力" ，可以用矩陣表示
+### Navier-Stokes Equations
 
 # Newton Cooling Law
