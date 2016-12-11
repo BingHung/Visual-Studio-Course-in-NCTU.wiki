@@ -41,7 +41,10 @@
 
 # Turbulent Flow Boundary
 
-
+* Re 逐漸增大，層流 -> 紊流 ，其流速會隨時間產生變動，而且是不規則性的
+* 雷諾應力
+* eddy thermal conductivity
+* 紊流，對熱傳是有幫助的，不過卻會導致更大的摩擦力 !!!
 
 # Viscosity and Heat Transfer Relationship
 
