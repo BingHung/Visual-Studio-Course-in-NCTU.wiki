@@ -13,7 +13,7 @@
 * BC1 => T(0)=T1 , T(L)=T2 ， T1 > T2
 * BC2 => T(0)=T1 , -k(dT/dx) = q2
 * BC3 => -k(dT/dx) = q1 ， -k(dT/dx) = q2 => NO SOLUTIONS
-* BC4 => T(0)=T1 , -k(dT/dx) = h(T-Tinfinity) , depend on Nu(=hL/k) ， Nu is large(對流極佳)， Nu is small(物體表面絕熱)
+* BC4 => T(0)=T1 , -k(dT/dx) = h(T-Tinfinity) , depend on Bi(=hL/k) ， Bi is large(對流極佳)， Bi is small(物體表面絕熱)
 
 # [2] Cylindrical Surface
 
