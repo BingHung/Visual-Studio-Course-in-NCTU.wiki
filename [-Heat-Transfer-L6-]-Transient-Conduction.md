@@ -15,4 +15,15 @@
 
 # 1D Transient problem
 
+1. 一維暫態熱擴散方程式
+2. 半無限長固體
+
 # 1D Transient problem with convection boundary condition
+
+1. 無因次參數式
+2. Heisler chart
+3. Fo (傅利葉數) -> at/L^2 -> (物體內的傳導熱傳率 / 物體內的儲能變化率)
+
+* 當 Fo 很大 ，表示物體大部分的能量透過傳導，傳給別人，自己本身只儲存少部分的能量
+* 當同一時間內 t = const , Fo 越大的材料代表 , a =thermal diffusivity (傳導能力 / 儲熱能力(材料熱容量)) , 前端溫度的效應能傳的比較深遠
+* 當相同材料，(a, L固定)，t 增加，Fo也增加，代表物體的能量接近飽和，故熱量流過此處，將不會儲存太多能量。  
