@@ -20,8 +20,10 @@
 * Pe 為主導 對流熱傳的重要參數 = Re * Pr =uL/a => |流體熱容率| / |流體的傳導熱傳率|
 
 ## Velocity Distribution and Approximate Solution
-
 ## Temperature Distribution and Approximate Solution
+
+* 自由對流 ，速度分布
+* 自由流體 ，溫度分布
 
 ## Other parameters
 
@@ -33,3 +35,27 @@
 
 * 自由對流中，邊界層外的外緣流體速度為零
 * 因為流體是受溫差而產生浮力所帶動
+
+# Turbulent Flow Free Convection
+
+* 自由對流邊界層流動行態 -> 須視流體浮力 與 黏滯力 比值而定
+* 為定量分析此現象，我們定義 -> Ra (Raleigh Number) -> 介定層流還是紊流
+* !!!! Ra 和 Br 的差別是
+* 若平板溫度小於流體溫度 ，則產生自由對流，流動方向向下 ; 我相反，則反之
+
+* 在內流場 (圓管流) 
+ * 層流 Re < 2100
+ * 過渡 2100 < Re < 4000
+ * 紊流 Re > 4000
+* 在外流場 (平板流)
+ * 層流 Re < 5E5
+ * 紊流 Re > 5E5
+ * !!! 沒有過度流嗎?
+* 自然對流中 (垂直平板)
+ * 層流 Ra < E9
+ * 紊流 Ra > E9
+
+# Cylindrical Tube or Sphere ball free convection
+
+
+ 
