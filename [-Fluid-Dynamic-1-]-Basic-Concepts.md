@@ -15,8 +15,10 @@
 * 分子距離 => 氣體 > 液體 > 固體
 
 ## [1-4] 固體力學，固體受剪力作用下 (剪力與剪應變之關係)
+* 剪應力(shear stress) = 剪力模數(shear modules) * 剪應變(shear strain)
 
 ## [1-5] 流體力學，流體受剪力作用下 (剪應力與剪應變率(速度梯度)之關係)
+* 
 
 ## [1-6] Newtonian Fluid , non-Newtonian Fluid , Bingham fluid , ideal fluid
 
