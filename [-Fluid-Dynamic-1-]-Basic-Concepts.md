@@ -29,12 +29,27 @@
 ### [1-6-2] non-Newtonian Fluid
 * 流體之剪應力與剪應變率呈 "非線性" 關係 
 * 血液，油漆
- * ps  
+ * pseudoplastic -> ( m < 1 ) -> 剪應變率越大，則黏性越小(流體將會越來越稀) 
+ * dilatant -> ( m > 1 ) -> 剪應變率越大，則黏性越大(流體將會越來越稠) 
 
 ### [1-6-3] Bingham Fluid
-* 
+* 當剪應力小於 "臨界剪應力" 時 ， 剪應變率為零
+* 當剪應力大於 "臨界剪應力" 時 ， 就是牛頓流體的性質
+* 牙膏，黏土
 
-# Continuum and math descriptions
+### [1-6-4] Ideal Fluid
+* 流體 "無黏性" ， "不可壓縮" 
+
+# [2] Continuum and math descriptions
+
+### [2-1] Continuum
+* 當物質分子， mean free path << characteristic length 時 ，可以忽略各別分子之間的行為，假設物質性質 "連續分布" ，巨觀觀察
+
+### [2-2] Knudsen Number (Kn)
+* 當物質分子， mean free path > characteristic length 時 ， 個別分子行為要個別討論 "以統計力學方法"去探討
+* 而 Kn ，就是用來界定 ，物質是不是連體
+ * Kn > 1 => (不是連體)
+ * Kn << 1 => (視為連體)
   
 # Fluid Viscosity
 
