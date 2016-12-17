@@ -57,9 +57,11 @@
 
 ### [2-4-1] Lagrangian 
 * 注意力集中在物質各 "質點上" ，以觀測物理性質隨時間的變化
+* B = B(t)
 
 ### [2-4-2] Eulerian
 * 注意力集中在 "固定在空間中的某一個範圍" ，以觀測物體隨 位置 與時間的變化
+* B = B(r,t)
 
 # [3] Fluid Viscosity
 
@@ -68,7 +70,26 @@
 * 欲產生相對運動，則流體內部必產生阻力(黏滯力)
 
 ## [3-2] Shear Stress and Viscosity
-* 
+* 由於阻力為流體黏滯性所產生的 ， 故阻力形成的剪應力稱為 "黏滯剪應力 (viscous shear stress)"
+
+## [3-3] Newton's law of viscosity
+
+## [3-4] Inviscid Fluid 
+* 流體的黏滯性為零
+
+## [3-5] Inviscid Flow
+* 流體黏滯剪應力為零
+
+## [3-6] Pressure , Temperature and Viscosity
+
+### [3-6-1] Liquid(液體)
+* 溫度升高，分子間的距離增大，分子彼此吸引力減少，黏滯性降低
+
+### [3-6-2] Gas(氣體)
+* 溫度升高，分子有很大的移動性，分子迅速產生碰撞，黏滯性更高
+
+### [3-6-3] Pressure Influence
+* 黏性受壓力影響較溫度小，故壓力可以忽略
 
 # Fluid Compress Ratio
 
