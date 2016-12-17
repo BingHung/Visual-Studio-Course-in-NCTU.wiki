@@ -91,6 +91,37 @@
 ### [3-6-3] Pressure Influence
 * 黏性受壓力影響較溫度小，故壓力可以忽略
 
-# Fluid Compress Ratio
+## [3-7] Viscosity Measurement 
+* viscometer
 
-# Fluid Density and Surface Tension
+# [4] Fluid Compress Ratio
+* 流體因受壓力作用，導致密度相對稱增加 -> 用 bulk modules (B) 去描述
+* 體積彈性模數，亦可以用來計算音速
+
+## [4-1] compressible fluid
+* 流體受壓力時，體積變小，密度變大
+
+## [4-2] incompressible fluid
+* 流體受壓力作用時，體積密度，皆不改變
+* 一般液體視為不可壓縮流體
+* 對氣體而言，一般流速在0.3倍音速之上的，才需考慮
+
+## [4-3] Coefficient of compressibility
+* bulk modules的倒數
+
+## [4-4] Water Hammer
+* 當管路中閥門突然關閉，則內部產生一壓力波往管路傳遞，而壓力波所造成的反射，加上管路運動變產生如敲打的聲音
+
+# [5] Fluid Density and Surface Tension
+
+## [5-1] Specific Weight 
+* 單位體積重量
+
+## [5-2] Specific Gravity
+* 某物質密度與水在4oC 密度的比值
+
+## [5-3] Surface Tension
+* 分子與分子間有吸引力，造成流體表面的一作用力
+
+## [5-4] Capillary
+* 葉體對壁面之附著力大於液體本身之內聚力，則液體壁面上會有上升的情形
